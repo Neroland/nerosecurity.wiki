@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerosecurity/doors-and-chests/>
+
 # Doors and Chests
 
 ## Security Door and Blast Door

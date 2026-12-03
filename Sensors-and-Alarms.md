@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerosecurity/sensors-and-alarms/>
+
 # Sensors and Alarms
 
 Sensors notice people. Alarms react. Both report to the installation they are linked to, and a sensor

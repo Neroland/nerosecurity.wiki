@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerosecurity/companion-app/>
+
 # NeroLink App and Notifications
 
 NeroSecurity can show your installations in the **NeroLink companion app** and send security

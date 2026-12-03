@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerosecurity/keycards/>
+
 # Keycards
 
 A keycard lets you hand out access without adding someone to the member list. The card carries a

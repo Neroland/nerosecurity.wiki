@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerosecurity/force-fields/>
+
 # Force Fields
 
 A **Force Field Emitter** projects a wall or a hollow box of **force field** blocks. Permitted players

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerosecurity/blocks-and-screens/>
+
 # Blocks and Screens
 
 Every NeroSecurity block and item, what its tooltip says, how it is made, and what each screen shows.

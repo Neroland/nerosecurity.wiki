@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerosecurity/access-levels/>
+
 # Access Levels
 
 Every NeroSecurity device asks one question: *is this player's level high enough?* This page explains

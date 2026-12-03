@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerosecurity/lockdown/>
+
 # Lockdown
 
 Lockdown hardens a whole installation with one action. While it is on, **every access check needs

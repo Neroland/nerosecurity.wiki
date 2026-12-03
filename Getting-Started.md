@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerosecurity/getting-started/>
+
 # Getting Started
 
 This page takes you from nothing to a door that only your members can open, in five steps. You need

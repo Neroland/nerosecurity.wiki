@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerosecurity/neroeconomy-integration/>
+
 # NeroEconomy integration
 
 NeroSecurity works with or without **NeroEconomy**. In this version nothing in NeroSecurity costs

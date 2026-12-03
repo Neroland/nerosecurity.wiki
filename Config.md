@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerosecurity/config/>
+
 # Config
 
 NeroSecurity's settings live in `config/nerosecurity.properties`, created on first launch. Keys are

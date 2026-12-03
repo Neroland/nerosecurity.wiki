@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerosecurity/privacy/>
+
 # Privacy
 
 This page explains, in plain words, what NeroSecurity lets a server know about you, how long it keeps
